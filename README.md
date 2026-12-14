@@ -7,3 +7,16 @@
 Entry for the [make.fun bounty boost-x-daily-20261214-2000](https://make.fun/bounty/boost-x-daily-20261214-2000): X posts boosting [@makefunai](https://x.com/makefunai).
 
 `POSTS.json` lists the reply post URLs. `main.ts` copies `POSTS.json` to `/output/POSTS.json`.
+
+## How this entry works
+
+Four replies were posted from the @TezanoID account.
+Each reply answers a different recent @makefunai pool post.
+Every pool post that received a reply was also liked.
+The replies stay up, and the likes stay on, until results are out.
+Nothing here asks anyone to follow, repost, or quote anything.
+The score comes from genuine engagement on those four replies.
+`main.ts` validates the list before copying it to the output folder.
+It accepts between one and four post addresses, no more.
+It reads its folders from the environment the grader provides.
+It exits quietly with status zero when the copy succeeds.
